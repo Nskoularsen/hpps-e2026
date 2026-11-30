@@ -13,6 +13,6 @@ test_numlib2: test_numlib2.c numlib2.c numlib2.h
 
 
 clean: 
-	rm -f test_numlib -f hexabyte
+	rm -f test_numlib -f hexabyte -f test_numlib2
 
 

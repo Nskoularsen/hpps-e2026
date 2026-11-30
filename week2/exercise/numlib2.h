@@ -15,3 +15,13 @@ int read_uint_ascii(FILE *f, uint32_t *out);
 int write_uint_ascii(FILE *f, uint32_t x);
 
 void skipspaces(FILE *f);
+
+
+// Write the provided 32-bit integer in *little endian byte order*
+// to the given file.  Returns 0 on success.
+int write_uint_le(FILE *f, uint32_t x);
+
+// Read little-endian 32-bit integer from given file.
+// Returns 0 on success.
+int read_uint_le(FILE *f, uint32_t *out);
+
