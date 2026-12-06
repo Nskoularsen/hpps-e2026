@@ -120,10 +120,10 @@ int write_double_ascii(FILE *f, double x) {
 }
 
 int write_uint_le(FILE *f, uint32_t x) {
-  fputc(x>>0,  f);
-  fputc(x>>8,  f);
-  fputc(x>>16, f);
-  fputc(x>>24, f);
+  fputc(x>>24,  f);
+  fputc(x>>16,  f);
+  fputc(x>>8, f);
+  fputc(x>>0, f);
   return 0;
 }
 
